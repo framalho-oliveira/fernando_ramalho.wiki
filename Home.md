@@ -24,7 +24,7 @@ environment running
 
 Say what the step will be
 
-    Give the example
+    telnet
 
 And repeat
 
